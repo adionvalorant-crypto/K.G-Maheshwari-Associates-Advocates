@@ -9,7 +9,15 @@ body {
   margin: 0;
   background: #F6F4EF;
   color: #17253A;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 button, input { font: inherit; }
 ::selection { background: #D9C9A8; color: #17253A; }
+
+/* Readability baseline */
+input, button { line-height: 1.45; }
+table { font-size: 0.9rem; }
